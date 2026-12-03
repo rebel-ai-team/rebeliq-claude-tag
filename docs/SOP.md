@@ -5,6 +5,8 @@ Companion to `Scribe Convert setup SOP.md`. Two SOPs, recorded with Denis on Min
 1. **Account Setup SOP** — A (agency-level, A1–A6) comes first, then the API run below, then B2–B7, then the A2P preparation SOP, then B1 last. Sites stays ON only while the account is being worked on (B3/B4, P1); B1 turns the entire Sites group OFF, and the end state is 35/67 features on. Then write the HubSpot completion note (run the final-note command) once everything, including B1, is done.
 2. **A2P preparation SOP** — P1 and P2. Runs after B2–B7 and before B1.
 
+Convert account cancellations are a separate process: [Convert Account Cancellation SOP](CANCELLATION-SOP.md). That SOP is the one place a Service stage is advanced. Do not advance the pipeline stage during account setup. Ads cancellations (Google or Facebook) are not covered.
+
 B7 and P2 custom values are set with the GHL customValues API: `GET /locations/{id}/customValues`, match by fieldKey or name, `PUT /locations/{id}/customValues/{cvId}` with `{name, value}`. Update an existing id only. Never create a custom value for these.
 
 Steps still not listed here stay manual — see the checklist split in project memory (`project_digital_pipeline.md`).
